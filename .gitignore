@@ -1,5 +1,4 @@
+/build
 composer.lock
-/.idea
 /vendor
-/node_modules
-/public/hot
+.phpunit.cache
