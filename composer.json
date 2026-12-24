@@ -1,8 +1,7 @@
 {
   "name": ":lc:vendor/:lc:package",
   "description": ":package_description",
-  "license": ":license",
-  "version": "1.0.0",
+  "license": "proprietary",
   "authors": [
     {
       "name": ":author_name",
@@ -10,9 +9,9 @@
       "homepage": ":author_homepage"
     }
   ],
-  "homepage": "https://github.com/:lc:vendor/:lc:package",
   "keywords": [
     "Laravel",
+    "Kvarion",
     ":uc:package"
   ],
   "require": {
